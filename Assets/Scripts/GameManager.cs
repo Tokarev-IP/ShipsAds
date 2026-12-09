@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -52,6 +53,12 @@ public class GameManager : MonoBehaviour
         yield return new WaitForSeconds(timeUntilDownloadScreen);
         gameOverScript.FinishGame();
         ShowDownloadScene();
+    }
+
+    public void RestartPlayable()
+    {
+        int activeSceneIndex = SceneManager.GetActiveScene().buildIndex;
+        SceneManager.LoadScene(activeSceneIndex);
     }
 
 }
