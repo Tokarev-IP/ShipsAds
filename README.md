@@ -2,6 +2,8 @@
 
 2D playable ad prototype built in Unity (C#).
 
+🎮 **Live Demo (WebGL):** [Play in Browser](https://tokarev-ip.github.io/ShipsAds/)
+
 ## Preview
 
 | Active Gameplay | Idle / Timeout Flow |
